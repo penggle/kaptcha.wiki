@@ -10,6 +10,8 @@ Below is an example of the init-param you would add to your web.xml. If you want
 `      <param-value>yes</param-value> `
 
 `</init-param>`
+
+
 Note: This only works with the KaptchaServlet. SimpleServlet does not pay attention to the web.xml parameters.
 
 #Details
